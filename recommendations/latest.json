@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-08T03:08:50.949714+00:00",
+  "generated_at": "2026-11-15T03:39:28.530677+00:00",
   "username": "SpreadSheets600",
   "results": [
     {
@@ -4315,8 +4315,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 150,
-      "total_forks": 36
+      "total_stars": 0,
+      "total_forks": 0
     },
     {
       "repo": "Arefin994/excuse-as-a-service",
@@ -82328,6 +82328,213 @@
       "recommendations": [
         {
           "repo": "Lulu5239/view-loggers",
+          "count": 0,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 0,
+          "total_forks": 0,
+          "score": 0.0,
+          "non_normalized": true
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 0,
+      "total_forks": 0
+    },
+    {
+      "repo": "hthienloc/dankapps",
+      "recommendations": [
+        {
+          "repo": "hthienloc/dankapps",
+          "count": 0,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 0,
+          "total_forks": 0,
+          "score": 0.0,
+          "non_normalized": true
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 0,
+      "total_forks": 0
+    },
+    {
+      "repo": "Raflyf/WallpaperLive",
+      "recommendations": [
+        {
+          "repo": "Raflyf/WallpaperLive",
+          "count": 0,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 0,
+          "total_forks": 0,
+          "score": 0.0,
+          "non_normalized": true
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 0,
+      "total_forks": 0
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "recommendations": [
+        {
+          "repo": "multica-ai/multica",
+          "count": 3,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 5103,
+          "total_forks": 543,
+          "score": 0.000588
+        },
+        {
+          "repo": "mattpocock/skills",
+          "count": 3,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 13566,
+          "total_forks": 1157,
+          "score": 0.000221
+        },
+        {
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "count": 3,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 20418,
+          "total_forks": 2027,
+          "score": 0.000147
+        },
+        {
+          "repo": "googleworkspace/cli",
+          "count": 2,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 5526,
+          "total_forks": 284,
+          "score": 0.000362
+        },
+        {
+          "repo": "HKUDS/DeepTutor",
+          "count": 2,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 6628,
+          "total_forks": 860,
+          "score": 0.000302
+        },
+        {
+          "repo": "sczhou/CodeFormer",
+          "count": 2,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 11818,
+          "total_forks": 2607,
+          "score": 0.000169
+        },
+        {
+          "repo": "garrytan/gstack",
+          "count": 2,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 16887,
+          "total_forks": 2359,
+          "score": 0.000118
+        },
+        {
+          "repo": "BlockRunAI/ClawRouter",
+          "count": 2,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 1923,
+          "total_forks": 174,
+          "score": 0.00104
+        },
+        {
+          "repo": "Shubhamsaboo/awesome-llm-apps",
+          "count": 2,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 14566,
+          "total_forks": 1759,
+          "score": 0.000137
+        },
+        {
+          "repo": "github/spec-kit",
+          "count": 2,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 22059,
+          "total_forks": 1488,
+          "score": 9.1e-05
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 178,
+      "total_forks": 18
+    },
+    {
+      "repo": "MControlSuite/msi-ec",
+      "recommendations": [
+        {
+          "repo": "MControlSuite/msi-ec",
           "count": 0,
           "metadata": {
             "description": null,
