@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:40:43.279080+00:00",
+  "generated_at": "2026-12-20T02:43:34.877010+00:00",
   "username": "SpreadSheets600",
   "results": [
     {
@@ -303,8 +303,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 4802,
-      "total_forks": 615
+      "total_stars": 4807,
+      "total_forks": 616
     },
     {
       "repo": "Moulberry/PandoraLauncher",
@@ -847,8 +847,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 73971,
-      "total_forks": 17022
+      "total_stars": 73976,
+      "total_forks": 17034
     },
     {
       "repo": "serverless-dns/serverless-dns",
@@ -5589,7 +5589,7 @@
         "languages": {}
       },
       "total_stars": 558,
-      "total_forks": 113
+      "total_forks": 115
     },
     {
       "repo": "best-of-ai/ai-directories",
@@ -6885,7 +6885,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 101436,
+      "total_stars": 101439,
       "total_forks": 24836
     },
     {
@@ -8907,7 +8907,7 @@
         "languages": {}
       },
       "total_stars": 11721,
-      "total_forks": 1227
+      "total_forks": 1228
     },
     {
       "repo": "upptime/upptime",
@@ -10679,7 +10679,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 41518,
+      "total_stars": 41521,
       "total_forks": 2882
     },
     {
@@ -10951,8 +10951,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 29288,
-      "total_forks": 1173
+      "total_stars": 29290,
+      "total_forks": 1175
     },
     {
       "repo": "troxler/awesome-css-frameworks",
@@ -11741,7 +11741,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 4616,
+      "total_stars": 4617,
       "total_forks": 189
     },
     {
@@ -12512,7 +12512,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 218,
+      "total_stars": 219,
       "total_forks": 13
     },
     {
@@ -12779,7 +12779,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 16817,
+      "total_stars": 16819,
       "total_forks": 1683
     },
     {
@@ -13841,7 +13841,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 5281,
+      "total_stars": 5283,
       "total_forks": 117
     },
     {
@@ -14387,7 +14387,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 27799,
+      "total_stars": 27802,
       "total_forks": 2790
     },
     {
@@ -14945,8 +14945,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 40880,
-      "total_forks": 2424
+      "total_stars": 40881,
+      "total_forks": 2425
     },
     {
       "repo": "discord-userdoccers/discord-userdoccers",
@@ -17308,8 +17308,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 95940,
-      "total_forks": 50338
+      "total_stars": 95941,
+      "total_forks": 50339
     },
     {
       "repo": "google-gemini/gemini-cli",
@@ -17594,8 +17594,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 55695,
-      "total_forks": 6524
+      "total_stars": 55696,
+      "total_forks": 6525
     },
     {
       "repo": "vinceliuice/Colloid-gtk-theme",
@@ -19590,7 +19590,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 48741,
+      "total_stars": 48750,
       "total_forks": 2267
     },
     {
@@ -20933,7 +20933,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 20088,
+      "total_stars": 20089,
       "total_forks": 1649
     },
     {
@@ -22404,7 +22404,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 12134,
+      "total_stars": 12135,
       "total_forks": 156
     },
     {
@@ -23541,7 +23541,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 3130,
+      "total_stars": 3131,
       "total_forks": 157
     },
     {
@@ -23826,7 +23826,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 81172,
+      "total_stars": 81173,
       "total_forks": 20160
     },
     {
@@ -24675,7 +24675,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 12323,
+      "total_stars": 12324,
       "total_forks": 2679
     },
     {
@@ -27535,8 +27535,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 2183,
-      "total_forks": 104
+      "total_stars": 0,
+      "total_forks": 0
     },
     {
       "repo": "FujiwaraChoki/MoneyPrinterV2",
@@ -28438,7 +28438,7 @@
         "languages": {}
       },
       "total_stars": 16365,
-      "total_forks": 1414
+      "total_forks": 1416
     },
     {
       "repo": "linera-io/linera-protocol",
@@ -28938,7 +28938,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 339915,
+      "total_stars": 339920,
       "total_forks": 38298
     },
     {
@@ -37787,7 +37787,7 @@
         "languages": {}
       },
       "total_stars": 5724,
-      "total_forks": 4090
+      "total_forks": 4091
     },
     {
       "repo": "UTSAVS26/PySnippets",
@@ -38335,7 +38335,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 14072,
+      "total_stars": 14073,
       "total_forks": 1779
     },
     {
@@ -40541,7 +40541,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 9424,
+      "total_stars": 9425,
       "total_forks": 927
     },
     {
@@ -41841,7 +41841,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 70807,
+      "total_stars": 70810,
       "total_forks": 6464
     },
     {
@@ -42113,7 +42113,7 @@
         "languages": {}
       },
       "total_stars": 36524,
-      "total_forks": 1442
+      "total_forks": 1443
     },
     {
       "repo": "sayaarcodes/pokefier",
@@ -42941,8 +42941,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 312889,
-      "total_forks": 54734
+      "total_stars": 312890,
+      "total_forks": 54735
     },
     {
       "repo": "camenduru/text-to-video-synthesis-colab",
@@ -45906,7 +45906,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 3205,
+      "total_stars": 3207,
       "total_forks": 507
     },
     {
@@ -47514,7 +47514,7 @@
         "languages": {}
       },
       "total_stars": 4336,
-      "total_forks": 471
+      "total_forks": 473
     },
     {
       "repo": "abhinavk99/jikanpy",
@@ -48046,7 +48046,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 136816,
+      "total_stars": 136820,
       "total_forks": 9847
     },
     {
@@ -51276,7 +51276,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 11403,
+      "total_stars": 11405,
       "total_forks": 2071
     },
     {
@@ -52920,7 +52920,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 11802,
+      "total_stars": 11805,
       "total_forks": 827
     },
     {
@@ -55828,7 +55828,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 75925,
+      "total_stars": 75926,
       "total_forks": 10554
     },
     {
@@ -56133,7 +56133,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 19874,
+      "total_stars": 19875,
       "total_forks": 3307
     },
     {
@@ -56502,7 +56502,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 2306,
+      "total_stars": 2307,
       "total_forks": 165
     },
     {
@@ -58059,7 +58059,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 72740,
+      "total_stars": 72741,
       "total_forks": 35880
     },
     {
@@ -59441,8 +59441,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 3999,
-      "total_forks": 827
+      "total_stars": 4040,
+      "total_forks": 831
     },
     {
       "repo": "bjarneo/cliamp",
@@ -62546,7 +62546,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 13345,
+      "total_stars": 13346,
       "total_forks": 477
     },
     {
@@ -63423,7 +63423,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 105308,
+      "total_stars": 105309,
       "total_forks": 7503
     },
     {
@@ -63729,7 +63729,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 5758,
+      "total_stars": 5767,
       "total_forks": 483
     },
     {
@@ -64344,7 +64344,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 14386,
+      "total_stars": 14387,
       "total_forks": 1977
     },
     {
@@ -64631,7 +64631,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 1980,
+      "total_stars": 1981,
       "total_forks": 179
     },
     {
@@ -66075,7 +66075,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 27510,
+      "total_stars": 27511,
       "total_forks": 1143
     },
     {
@@ -66354,8 +66354,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 15768,
-      "total_forks": 1544
+      "total_stars": 15781,
+      "total_forks": 1545
     },
     {
       "repo": "Leonxlnx/taste-skill",
@@ -66663,8 +66663,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 6336,
-      "total_forks": 418
+      "total_stars": 6347,
+      "total_forks": 419
     },
     {
       "repo": "LaurieWired/tailslayer",
@@ -67177,7 +67177,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 5431,
+      "total_stars": 5432,
       "total_forks": 588
     },
     {
@@ -67499,8 +67499,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 29203,
-      "total_forks": 4988
+      "total_stars": 29219,
+      "total_forks": 4995
     },
     {
       "repo": "multica-ai/andrej-karpathy-skills",
@@ -67524,7 +67524,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 6279,
+      "total_stars": 6293,
       "total_forks": 653
     },
     {
@@ -68078,8 +68078,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 5199,
-      "total_forks": 748
+      "total_stars": 5214,
+      "total_forks": 751
     },
     {
       "repo": "refactoringhq/tolaria",
@@ -69459,8 +69459,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 7265,
-      "total_forks": 895
+      "total_stars": 7271,
+      "total_forks": 897
     },
     {
       "repo": "Morganamilo/paru",
@@ -70045,7 +70045,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 134724,
+      "total_stars": 134729,
       "total_forks": 13718
     },
     {
@@ -70584,7 +70584,7 @@
         "languages": {}
       },
       "total_stars": 18233,
-      "total_forks": 1389
+      "total_forks": 1390
     },
     {
       "repo": "amruthpillai/reactive-resume",
@@ -70953,7 +70953,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 2803,
+      "total_stars": 2806,
       "total_forks": 406
     },
     {
@@ -71818,7 +71818,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 3758,
+      "total_stars": 3759,
       "total_forks": 306
     },
     {
@@ -72315,7 +72315,7 @@
         "languages": {}
       },
       "total_stars": 990,
-      "total_forks": 123
+      "total_forks": 124
     },
     {
       "repo": "google/eng-practices",
@@ -74201,7 +74201,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 2596,
+      "total_stars": 2597,
       "total_forks": 279
     },
     {
@@ -74464,8 +74464,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 900,
-      "total_forks": 86
+      "total_stars": 901,
+      "total_forks": 87
     },
     {
       "repo": "hacan359/tonkatsu_box",
@@ -76375,7 +76375,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 1349,
+      "total_stars": 1352,
       "total_forks": 167
     },
     {
@@ -76655,7 +76655,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 2170,
+      "total_stars": 2171,
       "total_forks": 186
     },
     {
@@ -76928,7 +76928,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 539,
+      "total_stars": 540,
       "total_forks": 58
     },
     {
@@ -77226,7 +77226,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 2715,
+      "total_stars": 2722,
       "total_forks": 169
     },
     {
@@ -78384,7 +78384,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 341,
+      "total_stars": 342,
       "total_forks": 29
     },
     {
@@ -78715,7 +78715,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 217,
+      "total_stars": 218,
       "total_forks": 40
     },
     {
@@ -78971,8 +78971,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 67,
-      "total_forks": 9
+      "total_stars": 68,
+      "total_forks": 10
     },
     {
       "repo": "mesamirh/MovieBox-Tui",
@@ -79153,7 +79153,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 37262,
+      "total_stars": 37266,
       "total_forks": 5053
     },
     {
@@ -79326,8 +79326,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 5049,
-      "total_forks": 756
+      "total_stars": 5060,
+      "total_forks": 758
     },
     {
       "repo": "HostServer001/jee_mains_pyqs_data_base",
@@ -79665,7 +79665,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 827,
+      "total_stars": 832,
       "total_forks": 88
     },
     {
@@ -79847,7 +79847,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 4728,
+      "total_stars": 4745,
       "total_forks": 306
     },
     {
@@ -79921,7 +79921,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 1650,
+      "total_stars": 1657,
       "total_forks": 155
     },
     {
@@ -80053,7 +80053,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 3205,
+      "total_stars": 3207,
       "total_forks": 192
     },
     {
@@ -80210,8 +80210,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 130,
-      "total_forks": 18
+      "total_stars": 131,
+      "total_forks": 19
     },
     {
       "repo": "TheoLeeCJ/SemIf",
@@ -80442,7 +80442,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 176,
+      "total_stars": 180,
       "total_forks": 5
     },
     {
@@ -80517,7 +80517,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 738,
+      "total_stars": 739,
       "total_forks": 72
     },
     {
@@ -80749,7 +80749,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 51,
+      "total_stars": 52,
       "total_forks": 0
     },
     {
@@ -81063,7 +81063,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 2965,
+      "total_stars": 2966,
       "total_forks": 130
     },
     {
@@ -81185,7 +81185,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 1424,
+      "total_stars": 1430,
       "total_forks": 232
     },
     {
@@ -81210,7 +81210,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 321,
+      "total_stars": 324,
       "total_forks": 108
     },
     {
@@ -81235,8 +81235,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 129,
-      "total_forks": 12
+      "total_stars": 130,
+      "total_forks": 13
     },
     {
       "repo": "itsfatduck/optimizerDuck",
@@ -81417,8 +81417,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 404,
-      "total_forks": 31
+      "total_stars": 405,
+      "total_forks": 33
     },
     {
       "repo": "Shib-Sankar-Das/Smart-Irrigation-System",
@@ -81492,8 +81492,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 7405,
-      "total_forks": 1562
+      "total_stars": 7437,
+      "total_forks": 1564
     },
     {
       "repo": "devangshekhawat/Fedora-45-Post-Install-Guide",
@@ -81542,7 +81542,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 83,
+      "total_stars": 86,
       "total_forks": 5
     },
     {
@@ -81592,8 +81592,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 1620,
-      "total_forks": 149
+      "total_stars": 1627,
+      "total_forks": 151
     },
     {
       "repo": "Arindam200/awesome-ai-apps",
@@ -81906,8 +81906,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 19316,
-      "total_forks": 1618
+      "total_stars": 19354,
+      "total_forks": 1620
     },
     {
       "repo": "duxlabs-dev/dux-shell",
@@ -82295,8 +82295,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 28,
-      "total_forks": 0
+      "total_stars": 29,
+      "total_forks": 1
     },
     {
       "repo": "little-systems/bloom",
@@ -82527,8 +82527,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 968,
-      "total_forks": 66
+      "total_stars": 983,
+      "total_forks": 67
     },
     {
       "repo": "MControlSuite/msi-ec",
@@ -82889,8 +82889,8 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 217,
-      "total_forks": 5
+      "total_stars": 220,
+      "total_forks": 6
     },
     {
       "repo": "MControlSuite/MControlCenter",
@@ -82964,7 +82964,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 14,
+      "total_stars": 17,
       "total_forks": 0
     },
     {
@@ -83146,7 +83146,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 43,
+      "total_stars": 44,
       "total_forks": 5
     },
     {
@@ -83278,7 +83278,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 77,
+      "total_stars": 80,
       "total_forks": 12
     },
     {
@@ -83435,7 +83435,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 4,
+      "total_stars": 5,
       "total_forks": 0
     },
     {
@@ -83460,7 +83460,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 1,
+      "total_stars": 0,
       "total_forks": 0
     },
     {
@@ -83484,7 +83484,7 @@
         "topics": [],
         "languages": {}
       },
-      "total_stars": 14,
+      "total_stars": 17,
       "total_forks": 1
     },
     {
@@ -83603,6 +83603,238 @@
       "recommendations": [
         {
           "repo": "caliber-labs/ai-setup",
+          "count": 0,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 0,
+          "total_forks": 0,
+          "score": 0.0,
+          "non_normalized": true
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 0,
+      "total_forks": 0
+    },
+    {
+      "repo": "Equicord/Equicord-2",
+      "recommendations": [
+        {
+          "repo": "Equicord/Equicord-2",
+          "count": 0,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 0,
+          "total_forks": 0,
+          "score": 0.0,
+          "non_normalized": true
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 0,
+      "total_forks": 0
+    },
+    {
+      "repo": "magnetite-browser/magnetite",
+      "recommendations": [
+        {
+          "repo": "magnetite-browser/magnetite",
+          "count": 0,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 0,
+          "total_forks": 0,
+          "score": 0.0,
+          "non_normalized": true
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 0,
+      "total_forks": 0
+    },
+    {
+      "repo": "t21dev/kitab",
+      "recommendations": [
+        {
+          "repo": "t21dev/kitab",
+          "count": 0,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 3,
+          "total_forks": 0,
+          "score": 0.0,
+          "non_normalized": true
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 3,
+      "total_forks": 0
+    },
+    {
+      "repo": "rokartur/rscode",
+      "recommendations": [
+        {
+          "repo": "caoscott/SReC",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 1116,
+          "total_forks": 104,
+          "score": 0.000896
+        },
+        {
+          "repo": "utkusen/wholeaked",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 1084,
+          "total_forks": 76,
+          "score": 0.000923
+        },
+        {
+          "repo": "antfu/eslint-config",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 5590,
+          "total_forks": 826,
+          "score": 0.000179
+        },
+        {
+          "repo": "Nyr/openvpn-install",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 22358,
+          "total_forks": 6501,
+          "score": 4.5e-05
+        },
+        {
+          "repo": "KaisenAmin/c_std",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 1183,
+          "total_forks": 77,
+          "score": 0.000845
+        },
+        {
+          "repo": "wapiti-scanner/wapiti",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 1491,
+          "total_forks": 245,
+          "score": 0.000671
+        },
+        {
+          "repo": "DovAmir/awesome-design-patterns",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 44571,
+          "total_forks": 3287,
+          "score": 2.2e-05
+        },
+        {
+          "repo": "MauriceNino/dashdot",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 3192,
+          "total_forks": 157,
+          "score": 0.000313
+        },
+        {
+          "repo": "kamranahmedse/developer-roadmap",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 363469,
+          "total_forks": 50132,
+          "score": 3e-06
+        },
+        {
+          "repo": "fleschutz/PowerShell",
+          "count": 1,
+          "metadata": {
+            "description": null,
+            "topics": [],
+            "languages": {}
+          },
+          "total_stars": 2865,
+          "total_forks": 547,
+          "score": 0.000349
+        }
+      ],
+      "metadata": {
+        "description": null,
+        "topics": [],
+        "languages": {}
+      },
+      "total_stars": 75,
+      "total_forks": 2
+    },
+    {
+      "repo": "made-in-common/icones",
+      "recommendations": [
+        {
+          "repo": "made-in-common/icones",
           "count": 0,
           "metadata": {
             "description": null,
